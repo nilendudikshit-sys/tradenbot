@@ -7,7 +7,7 @@ on:
     branches: ["main"]
 
 env:
-  AZURE_WEBAPP_NAME: tradenbot-live
+  AZURE_WEBAPP_NAME: tradenbotai
   IMAGE_NAME: tradenbot
 
 jobs:
