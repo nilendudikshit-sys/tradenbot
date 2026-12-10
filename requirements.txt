@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+pydantic
+python-dotenv
+yfinance
+pandas
+numpy
+langchain
+langchain-core
+langchain-huggingface
+huggingface-hub
+prometheus-fastapi-instrumentator
+
+langchain-groq
